@@ -1,19 +1,276 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lobinhos</title>
+
+    <title>JÃO STORE</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header class="cabecalho">
-      <div class="Nome-empresa">Lobinhos</div>
-    </header>
+
     
-     <section class="folder">
-            <img src="fotos/Jão - Memórias Póstumas.jpg" alt="Jão - Memórias Póstumas" class="imagem">
-    </section>
+<section id="inicio">
+
+    <div class="banner">
+
+        <img 
+            src="fotos/Jao_img.png"
+            alt="Jão na estética da turnê Memórias Póstumas"
+            class="foto-banner"
+        >
+
+        <div class="conteudo-banner">
+
+            <h1>
+                A POP-UP STORE DO JÃO
+                CHEGOU À SUA CIDADE.
+            </h1>
+
+            <p>
+                Uma experiência única para mergulhar
+                no universo de Memórias Póstumas.
+            </p>
+
+            <div class="informacoes">
+
+                <p>15 DE DEZEMBRO DE 2026</p>
+
+                <p>Rua Almeida Diaz, nº 1314</p>
+
+                <p>Votuporanga - SP</p>
+
+            </div>
+
+            <a href="#inscricao" class="botao-inscricao">
+                RESERVE SEU HORÁRIO
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="sobre">
+
+    <div class="apresentacao">
+
+        <h2>UMA EXPERIÊNCIA PARA GUARDAR NA MEMÓRIA</h2>
+
+        <p>
+            A POP-UP STORE de Memórias Póstumas chega
+            a Votuporanga para proporcionar um encontro
+            especial com o universo de Jão!
+        </p>
+
+        <p>
+            Prepare-se para conhecer produtos da turnê,
+            aproveitar ambientes temáticos, registrar
+            momentos especiais e viver experiências exclusivas.
+        </p>
+
+        <p>
+            E tem mais! Durante um período do evento,
+            teremos a presença especial de Jão,
+            com oportunidade de autógrafo.
+        </p>
+
+        <p>
+            Para completar essa experiência, teremos
+            open bar de bebidas não alcoólicas,
+            comidinhas e docinhos!
+        </p>
+
+        <h3>INSCRIÇÕES LIMITADAS!</h3>
+
+        <p>
+            Escolha seu horário e garanta sua participação.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="experiencias">
+
+    <h2>O QUE TE ESPERA?</h2>
+
+    <div class="experiencias-container">
+
+        <div class="experiencia">
+            <h3>Produtos da turnê</h3>
+            <p>
+                Conheça e adquira produtos especiais
+                de Memórias Póstumas.
+            </p>
+        </div>
+
+        <div class="experiencia">
+            <h3>Experiências exclusivas</h3>
+            <p>
+                Ambientes temáticos e espaços
+                para registrar momentos especiais.
+            </p>
+        </div>
+
+        <div class="experiencia">
+            <h3>Presença do Jão</h3>
+            <p>
+                Um momento especial com o artista
+                e oportunidade de autógrafo.
+            </p>
+        </div>
+
+        <div class="experiencia">
+            <h3>Open Bar</h3>
+            <p>
+                Bebidas não alcoólicas, comidinhas
+                e docinhos para aproveitar o evento.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="produtos">
+
+    <h2>PRODUTOS DA TURNÊ</h2>
+
+    <p>
+        Leve um pedacinho de Memórias Póstumas
+        com você.
+    </p>
+
+    <div class="produtos-container">
+
+        <div class="produto">
+            <img src="fotos/cortaVento.png"
+                 alt="Corta-vento verde">
+
+            <h3>Corta-vento MP</h3>
+
+            <p>R$ 399,90</p>
+        </div>
+
+        <div class="produto">
+            <img src="fotos/copo.png"
+                 alt="Copo térmico">
+
+            <h3>Copo térmico MP</h3>
+
+            <p>R$ 29,90</p>
+        </div>
+
+        <div class="produto">
+            <img src="fotos/sketbook.png"
+                 alt="Caderno verde">
+
+            <h3>Caderno MP</h3>
+
+            <p>R$ 49,90</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="inscricao">
+
+    <div class="formulario-container">
+
+        <h2>GARANTA SUA EXPERIÊNCIA!</h2>
+
+        <p>
+            As inscrições são limitadas!
+            Preencha seus dados e escolha
+            o horário da sua visita.
+        </p>
+
+        <form>
+
+            <div class="campo">
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome completo"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="celular">Celular:</label>
+                <input type="tel" id="celular"
+                    name="celular"
+                    placeholder="(00) 00000-0000"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade"
+                    name="cidade"
+                    placeholder="Digite sua cidade"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf"
+                    name="cpf"
+                    placeholder="000.000.000-00"
+                    required>
+            </div>
+
+            <div class="campo">
+
+                <label for="horario">
+                    Escolha seu horário:
+                </label>
+
+                <select id="horario"
+                    name="horario" required>
+
+                    <option value="">
+                        Selecione um horário
+                    </option>
+
+                    <option value="14h às 17h">
+                        1º horário — 14h às 17h
+                    </option>
+
+                    <option value="18h às 21h">
+                        2º horário — 18h às 21h
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button type="submit">
+                REALIZAR INSCRIÇÃO
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
 
 </body>
+
 </html>
